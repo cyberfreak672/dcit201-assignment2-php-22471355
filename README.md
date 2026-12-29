@@ -362,12 +362,6 @@ The tests demonstrated successful operations and the handling of invalid operati
 
 The student scores and payment details used in the programs are sample data for testing purposes.
 
-## AI Assistance Declaration
-
-ChatGPT was used during this assignment to explain object-oriented programming concepts, generate and structure PHP code, assist with debugging, provide Git commands and help prepare the documentation.
-
-I executed the programs locally and checked their outputs. AI assistance included code generation and was not limited to explanations.
-
 ## Conclusion
 
 This assignment demonstrates the practical application of encapsulation, inheritance, polymorphism and abstraction in PHP.
